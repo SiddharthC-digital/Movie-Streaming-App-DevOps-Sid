@@ -1,0 +1,93 @@
+[33mdfedb6d[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m docs update
+[33m372daca[m doc updates
+[33m8aaf6c5[m Doc Updates
+[33m437dc82[m fixed the image issue
+[33m7e2145d[m fixed jenkinsfile
+[33m9f35c22[m fixed the image tag issue
+[33m70a287d[m fixed the issue
+[33m4fbe07f[m updated the content
+[33mee0ec5a[m updated
+[33m5bff519[m Scripts Changes, Optimizations (#18)
+[33m4008a85[m Updated demo app
+[33m33fc810[m Merge branch 'main' of https://github.com/sudhanshuvlog/Movie-Streaming-App-DevOps
+[33mde793fc[m 10-12-2025 Bootcamp Resource
+[33mb3fcdf3[m Add YouTube links for workshop sessions
+[33m1598fa6[m Merge pull request #17 from sudhanshuvlog/feature/update-colour
+[33m6fb2e66[m updated colour
+[33ma8bfbbf[m Merge pull request #16 from sudhanshuvlog/feature/update-colour
+[33m8d640a0[m updated the title
+[33m57cc06b[m Merge pull request #15 from sudhanshuvlog/feature/css-change
+[33ma8266ba[m fixed css back
+[33me80efe5[m Fixed k8s deployment script
+[33me14b44e[m Merge pull request #14 from sudhanshuvlog/feature/colour-update
+[33mce63069[m updated the pipeline script
+[33m3885b09[m added sonar project properties
+[33m2c2ea84[m css fixes
+[33md12ad85[m Change SonarQube scan branch from 'dev' to 'main'
+[33m201b311[m Readme Update
+[33mf0b1525[m Update README.md
+[33me172e3d[m Added Command History
+[33m0165d18[m updated the script
+[33m8cbb39f[m Updated the variables
+[33m096307a[m Update README.md
+[33mab192d2[m Update README.md
+[33m5315256[m Update README.md
+[33m76f98c5[m Update configmap.yaml
+[33me8f1ed4[m Screenshot updated
+[33m112b45e[m Merge pull request #11 from sudhanshuvlog/dev
+[33m84802f8[m Update app.js
+[33m9c851e3[m Update package.json
+[33m70a107f[m Added test cases
+[33m89c5bf9[m Final Commit
+[33m7600f06[m Added Infra Steps
+[33m4aabd1e[m updated jenkinsfile
+[33me8d2a58[m updated configmap
+[33m2e610ff[m deployment yaml files
+[33m626e0a1[m removed the job dependency
+[33m9e95d99[m update
+[33m3d7f953[m updated
+[33mcbc2094[m updated test case
+[33m10bc2d0[m updated the scripts
+[33m14cdeda[m Update sonarqube-scan.yml
+[33me828f19[m updated the test cases
+[33m08092f3[m updated html with netflix template
+[33m1f3092b[m Update README.md
+[33me913c81[m Merge pull request #8 from sudhanshuvlog/feature/test-update
+[33m304d013[m updated the heading of gallery.html
+[33m3d738b5[m Merge pull request #7 from sudhanshuvlog/feature/test-update
+[33m60156f5[m testing..
+[33m148c559[m Update README.md
+[33mac45eb6[m Merge pull request #5 from sudhanshuvlog/feature-gfg
+[33mb350e8a[m updated gallery
+[33m0142024[m Update docker-compose.yml
+[33m552eeca[m updated ip
+[33ma969cc7[m Merge branch 'main' of https://github.com/sudhanshuvlog/Movie-Streaming-App-DevOps
+[33me4d40bf[m updated the doc
+[33mc69ec5f[m Merge pull request #3 from sudhanshuvlog/feature-jenkinsfileadditon
+[33m8d3760b[m updated gallery.html heading
+[33m4adf91f[m Merge pull request #2 from sudhanshuvlog/feature-jenkinsfileadditon
+[33m8ae835d[m updated workflow file
+[33mc50885e[m updated gallery.html
+[33m4bc5dc4[m Merge pull request #1 from sudhanshuvlog/feature-jenkinsfileadditon
+[33mcb4bada[m added jenkinsfile
+[33m6b3aeb6[m updated the trigger point on workflow
+[33m65b53b8[m Merge branch 'main' of https://github.com/sudhanshuvlog/Movie-Streaming-App-DevOps
+[33m4bb8eea[m updated the readme document
+[33m318f781[m ip update
+[33m97b5481[m updated the doc
+[33mb0cdbad[m readme update
+[33m306a6d6[m doc update
+[33m82e582e[m updated the doc
+[33md881283[m added project architecture
+[33m51a4b64[m Update docker-compose.yml
+[33m8521fb6[m Update sonarqube-scan.yml
+[33m816fb25[m Update sonarqube-scan.yml
+[33m3ea1c78[m Create sonar-project.properties
+[33mcffffd5[m Create sonarqube-scan.yml
+[33md4a3c88[m Delete app-backup.js
+[33m746ed44[m updated the gallery.html
+[33m1be8427[m updated the bucket name
+[33m0ce984c[m final app logic
+[33m10add6a[m new features added
+[33mad16fd8[m initial commit
+[33m21cbefa[m Initial commit
